@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080a0f" />
+    <meta name="description" content="FreelanceKit — the all-in-one operating system for independent professionals." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c10'/%3E%3Cpath d='M14 14h24v36H14z' fill='%23a8ef62'/%3E%3Cpath d='M38 14h12v12H38z' fill='%23f4f3ed'/%3E%3C/svg%3E" />
+    <title>FreelanceKit — Work at the speed of ambition</title>
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#" aria-label="FreelanceKit home">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span>Freelance<span class="brand-accent">Kit</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#product">Product</a>
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login" href="#login">Log in</a>
+        <a class="nav-cta" href="#start">Start free <span>↗</span></a>
+      </div>
+      <button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow reveal"><span class="status-dot"></span> Built for independent minds</div>
+          <h1 class="reveal">Work less.<br /><em>Earn more.</em></h1>
+          <p class="hero-lead reveal">One intelligent workspace for proposals, clients, projects, invoices, and everything in between.</p>
+          <div class="hero-actions reveal">
+            <a class="primary-button" href="#start"><span>Build your business</span><b>↗</b></a>
+            <button class="play-button" id="demo-button"><span class="play-icon">▶</span><span>Watch demo</span></button>
+          </div>
+          <div class="proof reveal">
+            <div class="avatars" aria-label="Customer avatars">
+              <span class="avatar avatar-a">AK</span>
+              <span class="avatar avatar-b">JS</span>
+              <span class="avatar avatar-c">ML</span>
+              <span class="avatar avatar-d">+2k</span>
+            </div>
+            <div><div class="stars">★★★★★</div><strong>4.9 <span>/ 5</span></strong></div>
+          </div>
+        </div>
+
+        <div class="orbital-stage" id="product" aria-label="Interactive FreelanceKit dashboard preview">
+          <div class="stage-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="dashboard-card" id="dashboard-card">
+            <div class="dashboard-top">
+              <div class="mini-brand"><span class="mini-logo"></span> FreelanceKit</div>
+              <div class="window-controls"><i></i><i></i><i></i></div>
+            </div>
+            <div class="dashboard-body">
+              <aside class="side-nav">
+                <button class="side-item active"><span>⌂</span><b>Overview</b></button>
+                <button class="side-item"><span>□</span><b>Projects</b></button>
+                <button class="side-item"><span>◫</span><b>Clients</b></button>
+                <button class="side-item"><span>◇</span><b>Invoices</b></button>
+              </aside>
+              <div class="dashboard-main">
+                <div class="welcome">
+                  <div><span>MONDAY, DEC 15</span><h3>Good morning, Alex.</h3></div>
+                  <button>+ New project</button>
+                </div>
+                <div class="metric-grid">
+                  <article><span>Revenue</span><strong>$24,680</strong><small>↗ 18.2%</small></article>
+                  <article><span>Active projects</span><strong>08</strong><small>3 due soon</small></article>
+                  <article><span>Hours saved</span><strong>32h</strong><small>this month</small></article>
+                </div>
+                <div class="chart-panel">
+                  <div class="chart-head"><div><span>Business overview</span><strong>$24,680</strong></div><span class="period">This month⌄</span></div>
+                  <div class="chart">
+                    <div class="grid-lines"><i></i><i></i><i></i><i></i></div>
+                    <svg viewBox="0 0 500 150" role="img" aria-label="Revenue chart">
+                      <defs>
+                        <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#a6ff4d" stop-opacity=".28"/>
+                          <stop offset="100%" stop-color="#a6ff4d" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path class="chart-area" d="M0,120 C45,116 60,102 95,108 C130,114 145,72 180,82 C220,94 235,56 275,62 C320,68 330,30 370,44 C410,58 430,18 500,24 L500,150 L0,150 Z"/>
+                      <path class="chart-line" d="M0,120 C45,116 60,102 95,108 C130,114 145,72 180,82 C220,94 235,56 275,62 C320,68 330,30 370,44 C410,58 430,18 500,24"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card client-card">
+            <div class="client-icon">N</div>
+            <div><span>New proposal accepted</span><strong>Nord & Co.</strong></div>
+            <b>+$8.4k</b>
+          </div>
+          <div class="floating-card invoice-card">
+            <div class="invoice-ring">✓</div>
+            <div><span>Invoice paid</span><strong>#INV-2048</strong></div>
+            <b>$2,800</b>
+          </div>
+          <div class="float-chip chip-one">12% <span>↑</span></div>
+          <div class="float-chip chip-two"><span>AI</span></div>
+        </div>
+      </section>
+
+      <section class="logo-strip" aria-label="Trusted companies">
+        <p>Trusted by 2,000+ independent professionals</p>
+        <div class="logos"><span>northstar</span><span>◼ Arc Studio</span><span>MONO</span><span>✦ vertex</span><span>Layers</span></div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="status-dot"></span> Everything in one place</div>
+          <h2>From first hello<br />to final <em>payment.</em></h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-number">01</span><div class="feature-icon">◇</div><h3>Win better work</h3><p>Create polished proposals that turn conversations into signed contracts.</p></article>
+          <article class="feature-card"><span class="feature-number">02</span><div class="feature-icon">◎</div><h3>Deliver with clarity</h3><p>Manage timelines, tasks, and feedback without losing the bigger picture.</p></article>
+          <article class="feature-card"><span class="feature-number">03</span><div class="feature-icon">$</div><h3>Get paid faster</h3><p>Send recurring invoices, track every payment, and know exactly what's due.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <div class="demo-modal" id="demo-modal" role="dialog" aria-modal="true" aria-label="Demo video" hidden>
+      <button class="modal-close" id="modal-close" aria-label="Close demo">×</button>
+      <div class="demo-screen">
+        <div class="demo-ring"></div>
+        <span>FreelanceKit</span>
+        <h2>Your business,<br />in motion.</h2>
+        <button id="modal-play">▶ Play overview</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
